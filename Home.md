@@ -5,11 +5,11 @@ Welcome to the costia wiki!
 3. Download Costia's source code. To do this manually, navigate to the main directory and click on the "Code" button. Select "Download ZIP" from the dropdown menu. You can then extract the ZIP file and access the source code.
 4. Download Costia's M-RCNN weights, found here: [https://github.com/AnthroHydro/costia/releases/tag/v](https://github.com/AnthroHydro/costia/releases/tag/v) You can then extract the ZIP files.
 5. Move the M-RCNN files to the correct place.
->Transfer the unzipped M-RCNN files to detector/models/logs.
->Make a new subfolder in logs, titled tacoplus.
->Move the mask_rcnn_taco_plus_0100 file to tacoplus.
->Make a new subfolder in logs, titled tacoscratch.
->Move mask_rcnn_taco_scratch_0100 to tacoscratch.
+Transfer the unzipped M-RCNN files to detector/models/logs.
+Make a new subfolder in logs, titled tacoplus.
+Move the mask_rcnn_taco_plus_0100 file to tacoplus.
+Make a new subfolder in logs, titled tacoscratch.
+Move mask_rcnn_taco_scratch_0100 to tacoscratch.
 7. Create a virtual environment in Anaconda with Python 3.6. To create the environment in the Anaconda Prompt window, use the command
 >conda create -n costia python=3.6
 And you will create an environment called costia. Activate it with the command
