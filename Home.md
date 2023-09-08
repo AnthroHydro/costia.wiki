@@ -19,5 +19,5 @@ and you will create an environment called costia. Activate it with the command
 "conda activate costia"
 7. Install the required python packages, listed in [requirements.txt](https://github.com/AnthroHydro/costia/blob/main/requirements.txt), in your virtual environment.
 To install a package in your conda environment, in the terminal type "conda install " followed by the package name.
-conda install will not work for opencv_python, norfair, or kivy. Instead use "pip install " followed by the package name.
+conda install will not work for opencv_python, norfair, or kivy. Instead use "pip install opencv-python==3.4.13.47", "pip install norfair", and "pip install kivy" respectively.
 8. To install pycocotools, use "pip install git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonAPI" You will need Microsoft Visual C++ 14.0 or greater. This can be obtained by adding Visual C++ Build Tools to Microsoft Visual Studio. If you need to install Visual Studio, download it [here](https://visualstudio.microsoft.com/downloads/)
