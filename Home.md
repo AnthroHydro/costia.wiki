@@ -13,7 +13,7 @@ Make a new subfolder in logs, titled tacoplus.
 Move the mask_rcnn_taco_plus_0100 file to tacoplus.
 Make a new subfolder in logs, titled tacoscratch.
 Move mask_rcnn_taco_scratch_0100 to tacoscratch.
-6. Create a virtual environment in Anaconda with Python 3.6. Open the Anaconda Prompt terminal, enter the command
+6. Create a virtual environment in Anaconda with Python. Open the Anaconda Prompt terminal, enter the command
 "conda create -n costia python"
 and you will create an environment called costia. Activate it with the command
 "conda activate costia"
