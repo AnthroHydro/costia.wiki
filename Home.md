@@ -14,10 +14,7 @@ Move the mask_rcnn_taco_plus_0100 file to tacoplus.
 Make a new subfolder in logs, titled tacoscratch.
 Move mask_rcnn_taco_scratch_0100 to tacoscratch.
 6. Create a virtual environment in Anaconda with Python 3.6. Open the Anaconda Prompt terminal, enter the command
-"conda create -n costia python=3.6"
+"conda create -n costia python"
 and you will create an environment called costia. Activate it with the command
 "conda activate costia"
-7. Install the required python packages, listed in [requirements.txt](https://github.com/AnthroHydro/costia/blob/main/requirements.txt), in your virtual environment.
-To install a package in your conda environment, in the terminal type "conda install " followed by the package name.
-conda install will not work for opencv_python, sahi, norfair, or kivy. Instead use "pip install opencv-python==4.3.0.38", "pip install sahi", "pip install norfair", and "pip install kivy" respectively. In addition, be sure to install opencv-python before sahi to avoid any errors.
-8. To install pycocotools, use "pip install git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonAPI" You will need Microsoft Visual C++ 14.0 or greater. This can be obtained by adding Visual C++ Build Tools to Microsoft Visual Studio. If you need to install Visual Studio, download it [here](https://visualstudio.microsoft.com/downloads/)
+7. Install the required python packages, navigate to the source code folder containing requirements.txt, and run the command "python -m pip install -r requirements.txt". Note that if you are using a Windows machine, you will need Microsoft Visual C++ 14.0 or greater. This can be obtained by adding Visual C++ Build Tools to Microsoft Visual Studio. If you need to install Visual Studio, download it [here](https://visualstudio.microsoft.com/downloads/)
